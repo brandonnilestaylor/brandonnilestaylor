@@ -5,6 +5,7 @@
 - 🔬 I like finding the problems people around me have and building the fix
 - 🎓 I study Computer Science at Hamilton College
 - 🔗 Everything else can be found on [hamapps.dev](https://hamapps.dev) and my [LinkedIn](https://www.linkedin.com/in/brandonnilestaylor)
+- 📫 You can reach me at bntaylor@hamilton.edu
 - 🛠️ Languages:
 
 ![Languages](https://skillicons.dev/icons?i=ts,js,py,cpp,java,c,postgres)
