@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | **HamEats** | Faster Hamilton dining menus, 1,300+ users | [Live](https://hameats.app) · [Code](https://github.com/HamAppsDev/hameats) |
 | **Hamilton Scheduler** | Your semester in Google Calendar, launching Spring 2027 | [Live](https://scheduler.hamapps.dev) · [Code](https://github.com/HamAppsDev/HamiltonScheduler) |
-| **Fellowship Advising Bot** | For Hamilton's Fellowships Office | [Code](https://github.com/HamAppsDev/Fellowship-Advising-Bot) |
+| **Fellowship Finder** | Helps Hamilton students find fellowships and deadlines (in progress) | [Code](https://github.com/HamAppsDev/Fellowship-Advising-Bot) |
 | **AI project** | In stealth | Coming soon |
 
 **In the queue:** more projects with Library & IT Services and the Fellowships Office.
