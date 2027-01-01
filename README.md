@@ -18,4 +18,4 @@
 | **Fellowship Finder** | Helps Hamilton students find fellowships and deadlines (in progress) | [Code](https://github.com/HamAppsDev/Fellowship-Advising-Bot) |
 | **AI project** | In stealth | Coming soon |
 
-**In the queue:** more projects with Library & IT Services and the Fellowships Office.
+**In the queue:** more projects with Library & IT Services.
